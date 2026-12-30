@@ -1,32 +1,63 @@
 <!doctype html>
 <html lang="ko">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>확률에 대한 철학적 시론 · Attractor Dynamics Inc</title>
+<title>수학 고전 한국어판 · Attractor Dynamics Inc</title>
 <style>
+*{box-sizing:border-box}
 body{margin:0;background:#f5f1e7;color:#193934;font-family:system-ui,sans-serif;word-break:keep-all}
-main{width:min(900px,87%);margin:8vh auto;display:grid;grid-template-columns:42% auto;gap:8%;align-items:center}
-img{display:block;width:100%;box-shadow:0 16px 35px #241a1326}
-h1,i{font-family:Georgia,"Noto Serif KR","AppleMyungjo",serif}
-h1{font-size:clamp(2.25rem,5vw,3.8rem);letter-spacing:-.05em;line-height:1.24;margin:.45em 0 .25em}
-i{font-size:1.15rem}
-p{line-height:1.8}
-a{color:inherit;text-underline-offset:.22em}
-nav{display:flex;gap:1.5em;align-items:center;margin:2rem 0}
-nav a:first-child{background:#193934;color:white;padding:.85em 1.4em;text-decoration:none}
-small{display:block;line-height:1.9}
-@media(max-width:720px){main{display:block;text-align:center;margin:2em auto}img{width:55%;max-width:230px;margin:0 auto 2em}nav{justify-content:center}}
+header,main,footer{width:min(940px,88%);margin:auto}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:1em;padding:3rem 0 1rem;border-bottom:1px solid}
+h1,h2,i{font-family:Georgia,"Noto Serif KR","AppleMyungjo",serif}
+h1,h2{margin:0;letter-spacing:-.05em;line-height:1.3}
+h1{font-size:clamp(1.35rem,3vw,1.85rem)}
+header span{font:italic 1.05rem Georgia,serif}
+article{display:grid;grid-template-columns:34% minmax(0,1fr);gap:8%;align-items:center;padding:3.25rem 0;border-bottom:1px solid #b5bbac}
+img{display:block;width:100%;height:auto;box-shadow:0 12px 28px #241a1326}
+h2{font-size:clamp(1.9rem,4vw,3.25rem);margin:.4em 0 .25em}
+i{display:block;font-size:1.08rem;color:#3a544f}
+p{line-height:1.7;margin:1.35em 0}
+a{color:inherit;text-underline-offset:.24em}
+a:focus-visible{outline:3px solid #952722;outline-offset:4px}
+nav{display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center}
+nav a:first-child{background:#193934;color:#fff;padding:.8em 1.35em;text-decoration:none}
+footer{line-height:1.8;padding:2rem 0 3rem}
+@media(max-width:720px){
+header{display:block;text-align:center;padding-top:2em}
+header span{display:block;margin-top:.35em}
+article{display:block;text-align:center;padding:2.4rem 0}
+img{width:62%;max-width:226px;margin:0 auto 2em}
+nav{justify-content:center}
+footer{text-align:center}
+}
 </style>
+</head>
+<body>
+<header><h1>수학 고전 한국어판</h1><span>Attractor Dynamics Inc</span></header>
 <main>
-<a href="library/laplace-philosophical-essay-on-probabilities-ko.pdf"><img src="cover.png" alt="확률에 대한 철학적 시론 한국어판 표지"></a>
-<section>
-<strong>피에르시몽 라플라스</strong>
-<h1>확률에 대한<br>철학적 시론</h1>
-<i lang="fr">Essai philosophique sur les probabilités</i>
-<p>1840년 프랑스어판을 바탕으로<br>전 18장을 한국어로 옮기고 그림과 표를 덧붙였습니다.</p>
-<nav><a href="library/laplace-philosophical-essay-on-probabilities-ko.pdf">PDF 읽기</a><a href="library/laplace-philosophical-essay-on-probabilities-ko.pdf" download>내려받기 ↓</a></nav>
-<small>한국어판 번역·편집 &nbsp; (주)어트랙터다이내믹스<br>Attractor Dynamics Inc · ChatGPT 활용<br>
-<a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a></small>
-</section>
+<article>
+  <a class="cover" href="library/laplace-philosophical-essay-on-probabilities-ko.pdf"><img src="cover.png" width="778" height="1100" alt="확률에 대한 철학적 시론 한국어판 표지"></a>
+  <section>
+    <strong>피에르시몽 라플라스</strong>
+    <h2>확률에 대한<br>철학적 시론</h2>
+    <i lang="fr">Essai philosophique sur les probabilités</i>
+    <p>1840년 프랑스어판 · 18장 · 143쪽<br>독자의 이해를 돕기 위해 그림과 표를 덧붙였습니다.</p>
+    <nav aria-label="피에르시몽 라플라스의 책"><a href="library/laplace-philosophical-essay-on-probabilities-ko.pdf" aria-label="확률에 대한 철학적 시론 PDF 읽기">PDF 읽기</a><a href="library/laplace-philosophical-essay-on-probabilities-ko.pdf" download aria-label="확률에 대한 철학적 시론 PDF 내려받기">내려받기 ↓</a></nav>
+  </section>
+</article>
+<article>
+  <a class="cover" href="library/riemann-on-the-hypotheses-underlying-geometry-ko.pdf"><img src="riemann-cover.png" width="778" height="1100" alt="기하학의 토대를 이루는 가설들에 관하여 한국어판 표지"></a>
+  <section>
+    <strong>베른하르트 리만</strong>
+    <h2>기하학의 토대를 이루는<br>가설들에 관하여</h2>
+    <i lang="de">Ueber die Hypothesen, welche der Geometrie zu Grunde liegen.</i>
+    <p>1854년 강연 · 1867년 독일어 별쇄본 · 21쪽<br>강연 3부 11절과 원전의 개요를 옮기고 그림 7점과 표 1개를 덧붙였습니다.</p>
+    <nav aria-label="베른하르트 리만의 책"><a href="library/riemann-on-the-hypotheses-underlying-geometry-ko.pdf" aria-label="기하학의 토대를 이루는 가설들에 관하여 PDF 읽기">PDF 읽기</a><a href="library/riemann-on-the-hypotheses-underlying-geometry-ko.pdf" download aria-label="기하학의 토대를 이루는 가설들에 관하여 PDF 내려받기">내려받기 ↓</a></nav>
+  </section>
+</article>
 </main>
+<footer><small>한국어판 번역·편집 &nbsp; (주)어트랙터다이내믹스<br>Attractor Dynamics Inc · LLM을 활용하여 번역했습니다.<br>
+<a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a></small></footer>
+</body>
 </html>
